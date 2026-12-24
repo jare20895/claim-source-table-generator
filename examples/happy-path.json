@@ -1,0 +1,17 @@
+{
+  "document_id": "brief-2026-05",
+  "title": "Cloud Migration Brief",
+  "text": "The pilot migration reduced nightly batch time by 37% [S1]. The team will expand the cutover checklist to include rollback owners. Source S2 reports that archive storage costs fell after lifecycle rules were enabled [S2].",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pilot Migration Measurement Notes",
+      "url": "https://example.test/pilot-notes"
+    },
+    {
+      "id": "S2",
+      "title": "Storage Cost Review",
+      "url": "https://example.test/storage-review"
+    }
+  ]
+}

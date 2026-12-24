@@ -1,0 +1,14 @@
+{
+  "document_id": "",
+  "title": "Broken Fixture",
+  "text": "",
+  "sources": [
+    {
+      "id": "S1"
+    },
+    {
+      "id": "S1",
+      "title": "Duplicate Source"
+    }
+  ]
+}

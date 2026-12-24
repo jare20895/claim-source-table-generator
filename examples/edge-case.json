@@ -1,0 +1,11 @@
+{
+  "document_id": "brief-unknown-source",
+  "title": "Facilities Update",
+  "text": "The new queue policy should reduce visitor wait time [S9]. The current lobby counter has three active service windows [S1].",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lobby Operations Snapshot"
+    }
+  ]
+}

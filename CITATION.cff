@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: claim-source-table-generator
+abstract: "Extracts claims from prose and creates a table showing source status and missing evidence."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/claim-source-table-generator

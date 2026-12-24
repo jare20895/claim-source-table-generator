@@ -1,0 +1,56 @@
+{
+  "claims": [
+    {
+      "claim": "The pilot migration reduced nightly batch time by 37% [S1].",
+      "claim_id": "C001",
+      "missing_evidence": "",
+      "sentence_index": 1,
+      "source_ids": [
+        "S1"
+      ],
+      "status": "sourced",
+      "unknown_source_ids": []
+    },
+    {
+      "claim": "The team will expand the cutover checklist to include rollback owners.",
+      "claim_id": "C002",
+      "missing_evidence": "Add a source citation or remove the unsupported claim.",
+      "sentence_index": 2,
+      "source_ids": [],
+      "status": "missing_source",
+      "unknown_source_ids": []
+    },
+    {
+      "claim": "Source S2 reports that archive storage costs fell after lifecycle rules were enabled [S2].",
+      "claim_id": "C003",
+      "missing_evidence": "",
+      "sentence_index": 3,
+      "source_ids": [
+        "S2"
+      ],
+      "status": "sourced",
+      "unknown_source_ids": []
+    }
+  ],
+  "safe_public_boundary": "Static analysis only; no source retrieval backend.",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Pilot Migration Measurement Notes",
+      "url": "https://example.test/pilot-notes"
+    },
+    {
+      "source_id": "S2",
+      "title": "Storage Cost Review",
+      "url": "https://example.test/storage-review"
+    }
+  ],
+  "summary": {
+    "claim_count": 3,
+    "document_id": "brief-2026-05",
+    "needs_evidence_count": 1,
+    "source_count": 2,
+    "sourced_count": 2,
+    "title": "Cloud Migration Brief"
+  }
+}
